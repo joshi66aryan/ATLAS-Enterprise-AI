@@ -1,0 +1,19 @@
+{
+  "sqltools.connections": [
+    {
+      "pgOptions": {
+        "ssl": {
+          "rejectUnauthorized": true
+        }
+      },
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "dpg-dcm3dpv40ujc73d69cs0-a.oregon-postgres.render.com",
+      "port": 5432,
+      "driver": "PostgreSQL",
+      "name": "Render PostgresSQL",
+      "database": "atlas_ai_db_vt5z",
+      "username": "atlas_user"
+    }
+  ]
+}
